@@ -1,0 +1,415 @@
+/*==================================================
+=                   RESET GENERAL                  =
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#222;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/*==================================================
+=                  CONTENEDOR APP                  =
+==================================================*/
+
+.telefono{
+    width:390px;
+    min-height:844px;
+    background:#fff;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+/*==================================================
+=                PANTALLA DE INICIO                =
+==================================================*/
+
+.pantalla{
+    height:844px;
+    background:#f25c63;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo{
+    width:170px;
+    margin-bottom:100px;
+}
+
+.comenzar{
+    text-decoration:none;
+    color:white;
+    font-size:34px;
+    font-weight:300;
+    transition:.3s;
+}
+
+.comenzar:hover{
+    transform:scale(1.05);
+}
+
+/*==================================================
+=               LOGIN Y REGISTRO
+==================================================*/
+
+.container-login{
+    width:390px;
+    height:844px;
+    background:#f25c63;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+.container-login h1{
+    color:white;
+    font-size:34px;
+    margin-bottom:40px;
+    text-align:center;
+    letter-spacing:1px;
+}
+
+.icono-usuario{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.icono-usuario i{
+    font-size:65px;
+    color:#666;
+}
+
+.container-login form{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.container-login input{
+    width:280px;
+    padding:14px;
+    margin-bottom:18px;
+    border:none;
+    border-radius:30px;
+    background:#d9d9d9;
+    text-align:center;
+    font-size:15px;
+    outline:none;
+}
+
+.container-login input::placeholder{
+    color:#555;
+}
+
+.btn-principal{
+    width:280px;
+    height:48px;
+    background:white;
+    border-radius:30px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+    margin-top:10px;
+    transition:.3s;
+}
+
+.btn-principal:hover{
+    transform:scale(1.04);
+}
+
+.link-login{
+    margin-top:18px;
+    color:black;
+    text-decoration:underline;
+    font-size:14px;
+}
+
+.terminos{
+    position:absolute;
+    bottom:25px;
+    color:white;
+    font-size:11px;
+}
+
+/*==================================================
+=                     NAVBAR                       =
+==================================================*/
+
+.navbar{
+    height:60px;
+    background:#f25c63;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 15px;
+}
+
+.logo-nav{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-nav img{
+    width:40px;
+}
+
+.logo-nav span{
+    color:white;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.iconos-nav{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.iconos-nav i{
+    font-size:20px;
+    color:black;
+    cursor:pointer;
+}
+
+.iconos-nav a{
+    color:black;
+    text-decoration:none;
+}
+/*==================================================
+=                 PÁGINA PRINCIPAL                 =
+==================================================*/
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:35px 20px;
+}
+
+.logo-central{
+    width:110px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    text-align:center;
+    font-size:14px;
+    line-height:22px;
+    color:#555;
+    max-width:320px;
+}
+
+/*==================================================
+=               SECCIÓN DE OPCIONES               =
+==================================================*/
+
+.seleccion{
+    margin-top:30px;
+    padding:20px;
+}
+
+.seleccion h3{
+    text-align:center;
+    margin-bottom:20px;
+    font-size:20px;
+}
+
+.opciones{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.card-opcion{
+    width:140px;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+    text-align:center;
+    padding:15px;
+    text-decoration:none;
+    color:black;
+    transition:.3s;
+}
+
+.card-opcion:hover{
+    transform:translateY(-5px);
+}
+
+.card-opcion img{
+    width:90px;
+    margin-bottom:10px;
+}
+
+.card-opcion span{
+    font-weight:bold;
+    font-size:17px;
+}
+
+/*==================================================
+=             PÁGINAS PIZZAS / COMBOS             =
+==================================================*/
+
+.titulo-menu{
+    text-align:center;
+    padding:25px 0;
+}
+
+.titulo-menu h2{
+    color:#f25c63;
+    font-size:32px;
+}
+
+.productos{
+    padding:0 18px 30px;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.producto{
+    display:flex;
+    align-items:center;
+    padding:15px;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+    text-decoration:none;
+    color:black;
+    transition:.3s;
+}
+
+.producto:hover{
+    transform:scale(1.02);
+}
+
+.producto img{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+}
+
+.info-producto{
+    flex:1;
+    margin-left:15px;
+}
+
+.info-producto h3{
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+.info-producto p{
+    font-size:13px;
+    color:#666;
+}
+
+.btn-agregar{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#f25c63;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:28px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn-agregar:hover{
+    transform:scale(1.1);
+}
+
+/*==================================================
+=                PANTALLA PEDIDO                  =
+==================================================*/
+
+.pedido-combo{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-top:50px;
+}
+
+.pedido-logo{
+    width:230px;
+    height:100px;
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.pedido-logo img{
+    width:80px;
+}
+
+.pedido-info{
+    width:230px;
+    height:330px;
+    background:#d9d9d9;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+.pedido-info h3{
+    font-size:18px;
+    font-weight:normal;
+    margin-bottom:30px;
+}
+
+.pedido-info p{
+    font-size:15px;
+    margin-bottom:35px;
+}
+
+.pedido-info h1{
+    font-size:55px;
+    font-weight:normal;
+}
+
+/*==================================================
+=                 RESPONSIVE                      =
+==================================================*/
+
+@media(max-width:420px){
+
+    body{
+        background:white;
+    }
+
+    .telefono{
+        width:100%;
+        min-height:100vh;
+        border-radius:0;
+    }
+
+}
